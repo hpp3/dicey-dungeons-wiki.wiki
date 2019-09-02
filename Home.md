@@ -1,2 +1,2 @@
 Welcome to the dicey-dungeons-wiki wiki!
-Test!
+[Test!](Test Page)!
